@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>Black Bishop</title>
+  <g fill="#000000">
+    <path d="M128 48 c-28 18 -48 48 -48 72 c0 18 12 34 28 34 h40 c16 0 28 -16 28 -34 c0 -24 -20 -54 -48 -72 z"/>
+    <rect x="118" y="92" width="20" height="44" rx="6" ry="6"/>
+    <path d="M84 164 c14 -10 32 -16 44 -16 s30 6 44 16 c12 8 18 18 18 30 v10 H66 v-10 c0 -12 6 -22 18 -30 z"/>
+    <rect x="64" y="212" width="128" height="16"/>
+    <rect x="56" y="230" width="144" height="18"/>
+    <rect x="48" y="250" width="160" height="20"/>
+  </g>
+</svg>

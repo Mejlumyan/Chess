@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>White Queen</title>
+  <g fill="#ffffff">
+    <!-- Crown with five points -->
+    <path d="M64 72
+             c10 0 22 10 32 20
+             c10 -16 20 -24 32 -24
+             c12 0 22 8 32 24
+             c10 -10 22 -20 32 -20
+             v36 H64 V72 z"/>
+    <!-- Jewel band -->
+    <rect x="76" y="108" width="104" height="18" rx="6" ry="6"/>
+    <!-- Upper body -->
+    <path d="M84 136 h88 c14 0 26 12 26 26 v10 H58 v-10 c0 -14 12 -26 26 -26 z"/>
+    <!-- Lower body -->
+    <path d="M76 182 c16 -10 36 -16 52 -16 s36 6 52 16 c14 8 22 18 22 30 v10 H54 v-10 c0 -12 8 -22 22 -30 z"/>
+    <!-- Base tiers -->
+    <rect x="64" y="212" width="128" height="16"/>
+    <rect x="56" y="230" width="144" height="18"/>
+    <rect x="48" y="250" width="160" height="20"/>
+  </g>
+</svg>

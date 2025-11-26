@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>White King</title>
+  <g fill="#ffffff">
+    <!-- Cross -->
+    <path d="M120 56 h16 v20 h20 v16 h-20 v20 h-16 v-20 h-20 V76 h20 V56 z"/>
+    <!-- Crown band -->
+    <rect x="76" y="116" width="104" height="16" rx="6" ry="6"/>
+    <!-- Upper body -->
+    <path d="M84 140 h88 c16 0 28 12 28 26 v8 H56 v-8 c0 -14 12 -26 28 -26 z"/>
+    <!-- Lower body -->
+    <path d="M74 182 c18 -10 38 -16 54 -16 s36 6 54 16 c16 8 24 18 24 30 v10 H50 v-10 c0 -12 8 -22 24 -30 z"/>
+    <!-- Base tiers -->
+    <rect x="64" y="212" width="128" height="16"/>
+    <rect x="56" y="230" width="144" height="18"/>
+    <rect x="48" y="250" width="160" height="20"/>
+  </g>
+</svg>

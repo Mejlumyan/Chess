@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>White Rook</title>
+  <g fill="#ffffff">
+    <!-- Battlements -->
+    <path d="M64 64 h32 v20 h24 V64 h32 v20 h24 V64 h32 v44 H64 V64 z"/>
+    <!-- Tower body -->
+    <path d="M80 108 h96 v76 c0 14 -10 26 -24 26 H104 c-14 0 -24 -12 -24 -26 V108 z"/>
+    <!-- Base tiers -->
+    <rect x="64" y="212" width="128" height="16"/>
+    <rect x="56" y="230" width="144" height="18"/>
+    <rect x="48" y="250" width="160" height="20"/>
+  </g>
+</svg>

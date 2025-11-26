@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <title>White Pawn</title>
+  <g fill="#ffffff">
+    <!-- Head -->
+    <circle cx="128" cy="84" r="28"/>
+    <!-- Collar -->
+    <path d="M92 116 h72 a18 18 0 0 1 0 36 h-72 a18 18 0 0 1 0 -36 z"/>
+    <!-- Body -->
+    <path d="M88 160
+             c0 0 12 -8 40 -8 s40 8 40 8
+             c12 6 20 18 20 32 v8 H68 v-8
+             c0 -14 8 -26 20 -32 z"/>
+    <!-- Base tiers -->
+    <rect x="64" y="212" width="128" height="16"/>
+    <rect x="56" y="230" width="144" height="18"/>
+    <rect x="48" y="250" width="160" height="20"/>
+  </g>
+</svg>
